@@ -61,13 +61,25 @@
       <dl class="spec">
         <div><dt><span class="label" data-n="01">Problem</span></dt><dd>Take the team from a 12,000 ft single-stage flight to a two-stage vehicle reaching 35,000 ft at Mach 1.7.</dd></div>
         <div><dt><span class="label" data-n="02">Constraints</span></dt><dd><ul><li>Pro75 and Pro54 motors held secure through boost, staging and recovery</li><li>Mach 1.7 loads</li><li>Fit within the shared airframe</li></ul></dd></div>
-        <div><dt><span class="label" data-n="03">Solution</span></dt><dd><ul><li>Booster stage designed in Onshape</li><li>Bulkheads, motor mounts and motor support structure</li><li>Motor handling and assembly procedures</li></ul></dd></div>
-        <div class="result"><dt><span class="label" data-n="04">Result</span></dt><dd>In the initial design proposal phase, preparing for the Launch Canada critical design review. The bulkhead design and motor support structure are being modelled in Onshape around the Pro75 and Pro54, with flight results to follow against the 35,000 ft, Mach 1.7 target.</dd></div>
+        <div><dt><span class="label" data-n="03">Solution</span></dt><dd><ul><li>Booster: Cesaroni Pro75 6GXL 9977M2245-P (M class)</li><li>Sustainer: Cesaroni Pro54 6GXL 2645L265-P (L class)</li><li>Booster motor mount: pinned positioning ring with bonded bulkhead, replacing the earlier bonded G10 bulkhead</li><li>Motor handling and assembly procedures</li></ul></dd></div>
+        <div class="result"><dt><span class="label" data-n="04">Result</span></dt><dd>Motors selected and the booster motor mount concept is set: 12,622 N·s total impulse, about 2,400 N·s under the 15,000 N·s Launch Canada multi-stage limit. Next, calculations to size the ring for a factor of safety of at least 2, then ordering parts, building and load testing.</dd></div>
       </dl>
-      <figure class="drawing">
-        <a href="assets/img/bulkhead-drawing.png" target="_blank" rel="noopener"><img src="assets/img/bulkhead-drawing.png" alt="Engineering drawing of the booster stage bulkhead in G10 fibreglass" width="1400" height="1980" loading="lazy"></a>
-        <figcaption class="label">Booster stage bulkhead · G10 fibreglass · Drawing 1.0</figcaption>
-      </figure>
+      <div class="caps three rk-motors">
+        <div><h3 class="label">Booster · Pro75 M2245</h3><ul><li>9,977 N·s total impulse</li><li>2,326 N average, 3,357 N peak thrust</li><li>4.3 s burn</li><li>8.18 kg loaded, 5.07 kg propellant</li><li>75 × 1,025 mm</li></ul></div>
+        <div><h3 class="label">Sustainer · Pro54 L265</h3><ul><li>2,645 N·s total impulse</li><li>267 N average, 471 N peak thrust</li><li>9.9 s burn, Mellow propellant</li><li>2.48 kg loaded, 1.60 kg propellant</li><li>54 × 649 mm</li></ul></div>
+        <div><h3 class="label">Vehicle total</h3><ul><li>12,622 N·s, N class</li><li>79% booster, 21% sustainer</li><li>10.66 kg motor mass at liftoff</li><li>6.68 kg propellant</li><li>Under the 15,000 N·s multi-stage limit</li></ul></div>
+      </div>
+      <div class="pillars rows rk-mount">
+        <div><span class="label" data-n="01">Main load path</span><p>Thrust goes into the fuselage base: the motor casing lip bears on the aft end of the fuselage.</p></div>
+        <div><span class="label" data-n="02">Positioning ring</span><p>A ring pinned and epoxied through the fuselage sidewall locates the bulkhead, which is epoxied under it. Cesaroni's aluminum mounting disk bolts to the bulkhead with three bolts, and the motor threads onto its boss.</p></div>
+        <div><span class="label" data-n="03">Backup load path</span><p>If the motor pushes forward, load runs disk, bolts, bulkhead, bond, ring, pins, fuselage. Sized for the worst case of the full 3,357 N peak on the ring: 2 × 3,357 N ≈ 6,700 N at a factor of safety of 2.</p></div>
+        <div><span class="label" data-n="04">Build and test</span><p>Bulkhead disk ordered through SendCutSend, bolt holes drilled on the HPL CNC machine, then a dry fit to confirm dimensions before pin holes are drilled with a pilot-hole jig. Ring and pin load tests and a process check on a test section follow the break.</p></div>
+      </div>
+      <div class="rk-figs">
+        <figure class="drawing"><a href="assets/img/booster-motor-mount-section.png" target="_blank" rel="noopener"><img src="assets/img/booster-motor-mount-section.png" alt="Section schematic of the Pro75 motor case, Cesaroni mounting disk, bulkhead, positioning ring and pins in the booster fuselage" width="1200" height="1168" loading="lazy"></a><figcaption class="label">Booster motor mount · section · not to scale</figcaption></figure>
+        <figure class="drawing"><a href="assets/img/booster-motor-mount-exploded.png" target="_blank" rel="noopener"><img src="assets/img/booster-motor-mount-exploded.png" alt="Exploded 3D view of the positioning ring, bulkhead disk, aluminum mounting disk and bolts" width="772" height="867" loading="lazy"></a><figcaption class="label">Exploded view · illustrative, dimensions not final</figcaption></figure>
+        <figure class="drawing"><a href="assets/img/positioning-ring-top-view.png" target="_blank" rel="noopener"><img src="assets/img/positioning-ring-top-view.png" alt="Top view of the positioning ring inside the fuselage with three pins" width="1000" height="1000" loading="lazy"></a><figcaption class="label">Positioning ring · top view · three pins</figcaption></figure>
+      </div>
     </div>
   </article>
 

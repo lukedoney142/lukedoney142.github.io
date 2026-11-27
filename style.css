@@ -224,3 +224,8 @@ section.flush { border-top: 0; padding-top: 0; }
 .mil-conrad { position: absolute; right: 16px; bottom: 16px; display: flex; align-items: center; gap: 10px; padding: 8px 16px 8px 8px; border-radius: 999px;
   background: #0c190b; border: 1px solid #2a3a29; color: #f4f4ef; font-size: .85rem; font-weight: 500; }
 .mil-conrad i { width: 22px; height: 22px; border-radius: 50%; background: var(--mil-gold); }
+.rk-motors, .rk-mount { margin-top: 48px; }
+.rk-figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 32px; align-items: start; }
+.rk-figs .drawing { margin: 0; max-width: none; }
+.rk-figs .drawing img { background: #fff; }
+@media (max-width: 900px) { .rk-figs { grid-template-columns: minmax(0, 1fr); } }

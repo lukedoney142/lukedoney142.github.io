@@ -16,7 +16,7 @@ def img(name, alt, pos="50% 50%"):
 
 FIGS = {
 "rocketry": f'''<div class="figs rk-figs">
-    <div class="drawing">{img("bulkhead-drawing.png", "Booster stage bulkhead drawing")}<span class="cap">Booster stage bulkhead · G10 fibreglass · Drawing 1.0</span></div>
+    <div class="drawing">{img("booster-motor-mount-section.png", "Booster motor mount section")}<span class="cap">Booster motor mount · positioning ring · not to scale</span></div>
     <div class="rk-col"><div class="rk-wrap">{ROCKET}</div><span class="cap">Vehicle layout</span></div>
   </div>''',
 "chrima": f'''<div class="figs grid g-chrima">

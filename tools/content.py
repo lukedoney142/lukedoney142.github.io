@@ -6,8 +6,8 @@ CASES = {
   title="Two-stage rocket: booster and motor integration", visual="rocket",
   problem="Take the team from a 12,000 ft single-stage flight to a two-stage vehicle reaching 35,000 ft at Mach 1.7.",
   constraints=["Pro75 and Pro54 motors held secure through boost, staging and recovery", "Mach 1.7 loads", "Fit within the shared airframe"],
-  solution=["Booster stage designed in Onshape", "Bulkheads, motor mounts and motor support structure", "Motor handling and assembly procedures"],
-  result="In the initial design proposal phase, preparing for the Launch Canada critical design review. The bulkhead design and motor support structure are being modelled in Onshape around the Pro75 and Pro54, with flight results to follow against the 35,000 ft, Mach 1.7 target."),
+  solution=["Booster: Cesaroni Pro75 6GXL 9977M2245-P (M class)", "Sustainer: Cesaroni Pro54 6GXL 2645L265-P (L class)", "Booster motor mount: pinned positioning ring with bonded bulkhead, replacing the earlier bonded G10 bulkhead", "Motor handling and assembly procedures"],
+  result="Motors selected and the booster motor mount concept is set: 12,622 N·s total impulse, about 2,400 N·s under the 15,000 N·s Launch Canada multi-stage limit. Next, calculations to size the ring for a factor of safety of at least 2, then ordering parts, building and load testing."),
 "chrima": dict(
   page="work", org="Chrima", role="Manufacturing Systems Specialist", dates="Summer 2026",
   title="On-floor weld inspection with optical metrology", visual="chrima",

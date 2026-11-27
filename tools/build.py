@@ -57,10 +57,22 @@ def case_visual(key):
     return visual(key, "case-visual visual")
 
 EXTRA = {
-"rocketry": '''<figure class="drawing">
-        <a href="assets/img/bulkhead-drawing.png" target="_blank" rel="noopener"><img src="assets/img/bulkhead-drawing.png" alt="Engineering drawing of the booster stage bulkhead in G10 fibreglass" width="1400" height="1980" loading="lazy"></a>
-        <figcaption class="label">Booster stage bulkhead · G10 fibreglass · Drawing 1.0</figcaption>
-      </figure>''',
+"rocketry": '''<div class="caps three rk-motors">
+        <div><h3 class="label">Booster · Pro75 M2245</h3><ul><li>9,977 N·s total impulse</li><li>2,326 N average, 3,357 N peak thrust</li><li>4.3 s burn</li><li>8.18 kg loaded, 5.07 kg propellant</li><li>75 × 1,025 mm</li></ul></div>
+        <div><h3 class="label">Sustainer · Pro54 L265</h3><ul><li>2,645 N·s total impulse</li><li>267 N average, 471 N peak thrust</li><li>9.9 s burn, Mellow propellant</li><li>2.48 kg loaded, 1.60 kg propellant</li><li>54 × 649 mm</li></ul></div>
+        <div><h3 class="label">Vehicle total</h3><ul><li>12,622 N·s, N class</li><li>79% booster, 21% sustainer</li><li>10.66 kg motor mass at liftoff</li><li>6.68 kg propellant</li><li>Under the 15,000 N·s multi-stage limit</li></ul></div>
+      </div>
+      <div class="pillars rows rk-mount">
+        <div><span class="label" data-n="01">Main load path</span><p>Thrust goes into the fuselage base: the motor casing lip bears on the aft end of the fuselage.</p></div>
+        <div><span class="label" data-n="02">Positioning ring</span><p>A ring pinned and epoxied through the fuselage sidewall locates the bulkhead, which is epoxied under it. Cesaroni's aluminum mounting disk bolts to the bulkhead with three bolts, and the motor threads onto its boss.</p></div>
+        <div><span class="label" data-n="03">Backup load path</span><p>If the motor pushes forward, load runs disk, bolts, bulkhead, bond, ring, pins, fuselage. Sized for the worst case of the full 3,357 N peak on the ring: 2 × 3,357 N ≈ 6,700 N at a factor of safety of 2.</p></div>
+        <div><span class="label" data-n="04">Build and test</span><p>Bulkhead disk ordered through SendCutSend, bolt holes drilled on the HPL CNC machine, then a dry fit to confirm dimensions before pin holes are drilled with a pilot-hole jig. Ring and pin load tests and a process check on a test section follow the break.</p></div>
+      </div>
+      <div class="rk-figs">
+        <figure class="drawing"><a href="assets/img/booster-motor-mount-section.png" target="_blank" rel="noopener"><img src="assets/img/booster-motor-mount-section.png" alt="Section schematic of the Pro75 motor case, Cesaroni mounting disk, bulkhead, positioning ring and pins in the booster fuselage" width="1200" height="1168" loading="lazy"></a><figcaption class="label">Booster motor mount · section · not to scale</figcaption></figure>
+        <figure class="drawing"><a href="assets/img/booster-motor-mount-exploded.png" target="_blank" rel="noopener"><img src="assets/img/booster-motor-mount-exploded.png" alt="Exploded 3D view of the positioning ring, bulkhead disk, aluminum mounting disk and bolts" width="772" height="867" loading="lazy"></a><figcaption class="label">Exploded view · illustrative, dimensions not final</figcaption></figure>
+        <figure class="drawing"><a href="assets/img/positioning-ring-top-view.png" target="_blank" rel="noopener"><img src="assets/img/positioning-ring-top-view.png" alt="Top view of the positioning ring inside the fuselage with three pins" width="1000" height="1000" loading="lazy"></a><figcaption class="label">Positioning ring · top view · three pins</figcaption></figure>
+      </div>''',
 "chrima": '''<div class="thumbs">
         <img src="assets/img/trackit-laser.jpg" alt="TrackIt scanner projecting laser lines onto a steel part" width="1050" height="1400" loading="lazy">
         <img src="assets/img/trackit-pins.jpg" alt="Steel part resting on reflective support pins" width="1400" height="1050" loading="lazy">
