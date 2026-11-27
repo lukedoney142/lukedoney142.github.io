@@ -60,7 +60,7 @@ EXTRA = {
 "rocketry": '''<div class="caps three rk-motors">
         <div><h3 class="label">Booster · Pro75 M2245</h3><ul><li>9,977 N·s total impulse</li><li>2,326 N average, 3,357 N peak thrust</li><li>4.3 s burn</li><li>8.18 kg loaded, 5.07 kg propellant</li><li>75 × 1,025 mm</li></ul></div>
         <div><h3 class="label">Sustainer · Pro54 L265</h3><ul><li>2,645 N·s total impulse</li><li>267 N average, 471 N peak thrust</li><li>9.9 s burn, Mellow propellant</li><li>2.48 kg loaded, 1.60 kg propellant</li><li>54 × 649 mm</li></ul></div>
-        <div><h3 class="label">Vehicle total</h3><ul><li>12,622 N·s, N class</li><li>79% booster, 21% sustainer</li><li>10.66 kg motor mass at liftoff</li><li>6.68 kg propellant</li><li>Under the 15,000 N·s multi-stage limit</li></ul></div>
+        <div><h3 class="label">Vehicle total</h3><ul><li>12,622 N·s, N class</li><li>79% booster, 21% sustainer</li><li>10.66 kg motor mass at liftoff</li><li>6.68 kg propellant</li></ul></div>
       </div>
       <div class="pillars rows rk-mount">
         <div><span class="label" data-n="01">Main load path</span><p>Thrust goes into the fuselage base: the motor casing lip bears on the aft end of the fuselage.</p></div>
@@ -69,9 +69,37 @@ EXTRA = {
         <div><span class="label" data-n="04">Build and test</span><p>Bulkhead disk ordered through SendCutSend, bolt holes drilled on the HPL CNC machine, then a dry fit to confirm dimensions before pin holes are drilled with a pilot-hole jig. Ring and pin load tests and a process check on a test section follow the break.</p></div>
       </div>
       <div class="rk-figs">
-        <figure class="drawing"><a href="assets/img/booster-motor-mount-section.png" target="_blank" rel="noopener"><img src="assets/img/booster-motor-mount-section.png" alt="Section schematic of the Pro75 motor case, Cesaroni mounting disk, bulkhead, positioning ring and pins in the booster fuselage" width="1200" height="1168" loading="lazy"></a><figcaption class="label">Booster motor mount · section · not to scale</figcaption></figure>
-        <figure class="drawing"><a href="assets/img/booster-motor-mount-exploded.png" target="_blank" rel="noopener"><img src="assets/img/booster-motor-mount-exploded.png" alt="Exploded 3D view of the positioning ring, bulkhead disk, aluminum mounting disk and bolts" width="772" height="867" loading="lazy"></a><figcaption class="label">Exploded view · illustrative, dimensions not final</figcaption></figure>
-        <figure class="drawing"><a href="assets/img/positioning-ring-top-view.png" target="_blank" rel="noopener"><img src="assets/img/positioning-ring-top-view.png" alt="Top view of the positioning ring inside the fuselage with three pins" width="1000" height="1000" loading="lazy"></a><figcaption class="label">Positioning ring · top view · three pins</figcaption></figure>
+        <figure class="mt-fig mt-sec"><div class="mt-sc"><svg class="mt" viewBox="0 0 570 620" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Section view of the booster motor mount: positioning ring pinned through the fuselage wall, bulkhead epoxied under it, Cesaroni aluminum mounting disk bolted to the bulkhead, and the Pro75 motor case threaded onto the disk's boss. Thrust bears on the fuselage base through the casing lip.">
+<defs><pattern id="mt-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6"/></pattern>
+<marker id="mt-arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z"/></marker></defs>
+<g transform="translate(-60 0)">
+<path class="ax" d="M100 150 V64" marker-end="url(#mt-arr)"/><text class="n dim" x="112" y="70">FWD</text>
+<rect class="wall" x="230" y="40" width="6" height="420"/><rect class="wall" x="364" y="40" width="6" height="420"/>
+<rect class="case" x="238" y="214" width="124" height="306"/>
+<text class="n" x="300" y="362" text-anchor="middle">PRO75 6GXL</text><text class="s" x="300" y="380" text-anchor="middle">motor case</text>
+<rect class="lip" x="222" y="520" width="156" height="18"/>
+<rect class="bulk" x="236" y="140" width="128" height="22"/>
+<rect class="disk" x="250" y="162" width="100" height="14"/>
+<rect class="disk boss" x="280" y="176" width="40" height="38"/>
+<rect class="ring" x="236" y="110" width="12" height="30"/><rect class="ring" x="352" y="110" width="12" height="30"/>
+<rect class="pin" x="230" y="122" width="18" height="5"/><rect class="pin" x="352" y="122" width="18" height="5"/>
+<rect class="hw" x="267" y="124" width="6" height="68"/><rect class="hw" x="262" y="127" width="16" height="10"/><rect class="wsh" x="261" y="137" width="18" height="3"/><rect class="wsh" x="261" y="176" width="18" height="3"/><rect class="hw" x="262" y="179" width="16" height="10"/><rect class="hw" x="327" y="124" width="6" height="68"/><rect class="hw" x="322" y="127" width="16" height="10"/><rect class="wsh" x="321" y="137" width="18" height="3"/><rect class="wsh" x="321" y="176" width="18" height="3"/><rect class="hw" x="322" y="179" width="16" height="10"/>
+<path class="thr" d="M246 604 V550" marker-end="url(#mt-arr)"/><path class="thr" d="M354 604 V550" marker-end="url(#mt-arr)"/>
+<text class="n k" x="300" y="590" text-anchor="middle">THRUST</text>
+<path class="ld" d="M364 116 H392 L404 66"/><text class="n" x="410" y="70">POSITIONING RING</text><text class="s" x="410" y="89">pinned + epoxied to sidewall</text><path class="ld" d="M370 124.5 H392 L404 110"/><text class="n" x="410" y="114">PINS ×3</text><text class="s" x="410" y="133">through the wall, cut flush</text><path class="ld" d="M364 151 H392 L404 154"/><text class="n" x="410" y="158">BULKHEAD</text><text class="s" x="410" y="177">epoxied under the ring</text><path class="ld" d="M350 169 H392 L404 198"/><text class="n" x="410" y="202">MOUNTING DISK</text><text class="s" x="410" y="221">Cesaroni aluminum</text><path class="ld" d="M320 200 H392 L404 242"/><text class="n" x="410" y="246">THREADED BOSS</text><text class="s" x="410" y="265">motor threads onto it</text><path class="ld" d="M378 529 H392 L404 520"/><text class="n" x="410" y="524">MAIN LOAD PATH</text><text class="s" x="410" y="543">casing lip on fuselage base</text><path class="ld" d="M262 184 H218 L206 196"/><text class="n" x="200" y="200" text-anchor="end">BOLTS ×3</text><text class="s" x="200" y="219" text-anchor="end">washers, 2 nuts each</text><path class="ld" d="M230 330 H206"/><text class="n" x="200" y="334" text-anchor="end">FUSELAGE</text>
+</g></svg></div><figcaption class="label">Booster motor mount · section · not to scale</figcaption></figure>
+        <figure class="mt-fig mt-exp"><div class="mt-sc"><svg class="mt" viewBox="0 0 640 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Exploded 3D view, nose up: positioning ring and pins, bulkhead disk, Cesaroni aluminum mounting disk with threaded boss, and the bolts, washers and nuts.">
+<image href="assets/img/booster-motor-mount-exploded.png" x="20" y="20" width="376.4" height="420"/>
+<path class="ld" d="M311.9 99.9 H404"/><text class="n" x="412" y="104">POSITIONING RING</text><text class="s" x="412" y="123">pinned + epoxied to fuselage</text><path class="ld" d="M316.5 182.5 H404"/><text class="n" x="412" y="186">BULKHEAD DISK</text><text class="s" x="412" y="205">epoxied under ring · SendCutSend</text><path class="ld" d="M298.2 269.7 H404"/><text class="n" x="412" y="274">MOUNTING DISK</text><text class="s" x="412" y="293">Cesaroni part · threaded boss</text><path class="ld" d="M233.0 379.9 H404"/><text class="n" x="412" y="384">BOLTS, WASHERS, NUTS</text><text class="s" x="412" y="403">2 nuts per bolt · pins flush</text>
+</svg></div><figcaption class="label">Exploded view · nose up · shapes illustrative, dimensions not final</figcaption></figure>
+        <figure class="mt-fig mt-top"><div class="mt-sc"><svg class="mt" viewBox="0 0 560 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top view of the positioning ring inside the fuselage, held by three pins through the wall, with the bulkhead below it.">
+<circle class="wallc" cx="190" cy="200" r="150"/>
+<circle class="bulk" cx="190" cy="200" r="132"/>
+<circle class="ringc" cx="190" cy="200" r="139"/>
+<line class="pinl" x1="80.9" y1="137.0" x2="56.6" y2="123.0"/><line class="pinl" x1="299.1" y1="137.0" x2="323.4" y2="123.0"/><line class="pinl" x1="190.0" y1="326.0" x2="190.0" y2="354.0"/>
+<text class="n" x="190" y="198" text-anchor="middle">BULKHEAD</text><text class="s" x="190" y="216" text-anchor="middle">below the ring</text>
+<path class="ld" d="M267.0 66.6 H352 L364 66"/><text class="n" x="370" y="70">FUSELAGE</text><path class="ld" d="M323.4 123.0 H352 L364 130"/><text class="n" x="370" y="134">PINS ×3</text><text class="s" x="370" y="153">epoxied, cut flush</text><path class="ld" d="M324.3 236.0 H352 L364 240"/><text class="n" x="370" y="244">POSITIONING RING</text><text class="s" x="370" y="263">pinned + epoxied</text>
+</svg></div><figcaption class="label">Positioning ring · top view · not to scale</figcaption></figure>
       </div>''',
 "chrima": '''<div class="thumbs">
         <img src="assets/img/trackit-laser.jpg" alt="TrackIt scanner projecting laser lines onto a steel part" width="1050" height="1400" loading="lazy">

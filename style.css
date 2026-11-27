@@ -225,7 +225,36 @@ section.flush { border-top: 0; padding-top: 0; }
   background: #0c190b; border: 1px solid #2a3a29; color: #f4f4ef; font-size: .85rem; font-weight: 500; }
 .mil-conrad i { width: 22px; height: 22px; border-radius: 50%; background: var(--mil-gold); }
 .rk-motors, .rk-mount { margin-top: 48px; }
-.rk-figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 32px; align-items: start; }
-.rk-figs .drawing { margin: 0; max-width: none; }
-.rk-figs .drawing img { background: #fff; }
-@media (max-width: 900px) { .rk-figs { grid-template-columns: minmax(0, 1fr); } }
+.rk-figs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; margin-top: 48px; }
+.rk-figs .mt-sec { grid-row: span 2; }
+.mt-fig { margin: 0; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.mt-sc { flex: 1; display: grid; place-items: center; padding: clamp(16px, 3vw, 32px); background: var(--raised); border: 1px solid var(--line); overflow-x: auto; }
+.mt { width: 100%; height: auto; display: block; }
+.mt text { font-family: var(--body); }
+.mt text.n { font: 400 13px var(--mono); letter-spacing: .12em; fill: var(--ink); }
+.mt text.s { font-size: 14px; fill: var(--ink-soft); }
+.mt text.dim { fill: var(--ink-faint); }
+.mt text.k { fill: var(--steel); }
+.mt .ld { fill: none; stroke: var(--ink-faint); stroke-width: 1; }
+.mt .ax { fill: none; stroke: var(--ink-faint); stroke-width: 1.2; }
+.mt .thr { fill: none; stroke: var(--steel); stroke-width: 2; }
+.mt marker path { fill: var(--steel); }
+.mt pattern line { stroke: var(--steel); stroke-width: 1; stroke-opacity: .6; }
+.mt .wall { fill: var(--ink-faint); }
+.mt .wallc { fill: none; stroke: var(--ink-faint); stroke-width: 8; }
+.mt .case { fill: #191c21; stroke: var(--ink-faint); stroke-width: 1; }
+.mt .lip { fill: #2a2e35; stroke: var(--ink-faint); stroke-width: 1; }
+.mt .bulk { fill: #a9b36a; fill-opacity: .28; stroke: #a9b36a; stroke-width: 1; }
+.mt .disk { fill: var(--steel); fill-opacity: .22; stroke: var(--steel); stroke-width: 1; }
+.mt .boss { fill: url(#mt-hatch); }
+.mt .ring { fill: #c26a3d; }
+.mt .ringc { fill: none; stroke: #c26a3d; stroke-width: 13; }
+.mt .pin { fill: var(--ink); }
+.mt .pinl { stroke: var(--ink); stroke-width: 5; }
+.mt .hw { fill: #6b717b; }
+.mt .wsh { fill: var(--steel); }
+@media (max-width: 900px) {
+  .rk-figs { grid-template-columns: minmax(0, 1fr); }
+  .rk-figs .mt-sec { grid-row: auto; }
+  .mt-sc { padding: 10px; }
+}
