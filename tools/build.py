@@ -52,8 +52,9 @@ def visual(key, cls="visual"):
 
 def case_visual(key):
     if CASES[key]["visual"] == "robotweld":
-        return ('<div class="case-visual visual clip" style="aspect-ratio: 4 / 5; max-width: 560px"><video style="object-position: 50% 30%" src="assets/video/robot-cell.mp4" poster="assets/img/robot-poster.jpg" '
-                'controls muted playsinline preload="metadata" aria-label="Video of the upgraded FANUC robot welding on the fixture table"></video></div>')
+        return ('<div class="case-visual pair"><div class="visual"><video style="object-position: 50% 30%" src="assets/video/robot-cell.mp4" poster="assets/img/robot-poster.jpg" '
+                'controls muted playsinline preload="metadata" aria-label="Video of the upgraded FANUC robot welding on the fixture table"></video></div>'
+                '<div class="visual"><img src="assets/img/robot-parts.jpg" alt="Welded frames and fixtures staged on the Chrima shop floor" width="1050" height="1400" loading="lazy"></div></div>')
     return visual(key, "case-visual visual")
 
 EXTRA = {
@@ -63,10 +64,10 @@ EXTRA = {
         <div><h3 class="label">Vehicle total</h3><ul><li>12,622 N·s, N class</li><li>79% booster, 21% sustainer</li><li>10.66 kg motor mass at liftoff</li><li>6.68 kg propellant</li></ul></div>
       </div>
       <div class="pillars rows rk-mount">
-        <div><span class="label" data-n="01">Main load path</span><p>Thrust goes into the fuselage base: the motor casing lip bears on the aft end of the fuselage.</p></div>
-        <div><span class="label" data-n="02">Positioning ring</span><p>A ring pinned and epoxied through the fuselage sidewall locates the bulkhead, which is epoxied under it. Cesaroni's aluminum mounting disk bolts to the bulkhead with three bolts, and the motor threads onto its boss.</p></div>
-        <div><span class="label" data-n="03">Backup load path</span><p>If the motor pushes forward, load runs disk, bolts, bulkhead, bond, ring, pins, fuselage. Sized for the worst case of the full 3,357 N peak on the ring: 2 × 3,357 N ≈ 6,700 N at a factor of safety of 2.</p></div>
-        <div><span class="label" data-n="04">Build and test</span><p>Bulkhead disk ordered through SendCutSend, bolt holes drilled on the HPL CNC machine, then a dry fit to confirm dimensions before pin holes are drilled with a pilot-hole jig. Ring and pin load tests and a process check on a test section follow the break.</p></div>
+        <div><span class="label">Main load path</span><p>Thrust goes into the fuselage base: the motor casing lip bears on the aft end of the fuselage.</p></div>
+        <div><span class="label">Positioning ring</span><p>A ring pinned and epoxied through the fuselage sidewall locates the bulkhead, which is epoxied under it. Cesaroni's aluminum mounting disk bolts to the bulkhead with three bolts, and the motor threads onto its boss.</p></div>
+        <div><span class="label">Backup load path</span><p>If the motor pushes forward, load runs disk, bolts, bulkhead, bond, ring, pins, fuselage. Sized for the worst case of the full 3,357 N peak on the ring: 2 × 3,357 N ≈ 6,700 N at a factor of safety of 2.</p></div>
+        <div><span class="label">Build and test</span><p>Bulkhead disk ordered through SendCutSend, bolt holes drilled on the HPL CNC machine, then a dry fit to confirm dimensions before pin holes are drilled with a pilot-hole jig. Ring and pin load tests and a process check on a test section follow the break.</p></div>
       </div>
       <div class="rk-figs">
         <figure class="mt-fig mt-sec"><div class="mt-sc"><svg class="mt" viewBox="0 0 570 620" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Section view of the booster motor mount: positioning ring pinned through the fuselage wall, bulkhead epoxied under it, Cesaroni aluminum mounting disk bolted to the bulkhead, and the Pro75 motor case threaded onto the disk's boss. Thrust bears on the fuselage base through the casing lip.">
@@ -101,16 +102,13 @@ EXTRA = {
 <path class="ld" d="M267.0 66.6 H352 L364 66"/><text class="n" x="370" y="70">FUSELAGE</text><path class="ld" d="M323.4 123.0 H352 L364 130"/><text class="n" x="370" y="134">PINS ×3</text><text class="s" x="370" y="153">epoxied, cut flush</text><path class="ld" d="M324.3 236.0 H352 L364 240"/><text class="n" x="370" y="244">POSITIONING RING</text><text class="s" x="370" y="263">pinned + epoxied</text>
 </svg></div><figcaption class="label">Positioning ring · top view · not to scale</figcaption></figure>
       </div>''',
-"chrima": '''<div class="thumbs">
-        <img src="assets/img/trackit-laser.jpg" alt="TrackIt scanner projecting laser lines onto a steel part" width="1050" height="1400" loading="lazy">
-        <img src="assets/img/trackit-pins.jpg" alt="Steel part resting on reflective support pins" width="1400" height="1050" loading="lazy">
-        <img src="assets/img/trackit-tripod.jpg" alt="Revopoint TrackIt optical tracker on a tripod" width="1050" height="1400" loading="lazy">
-        <img src="assets/img/trackit-scanner.jpg" alt="Handheld TrackIt scanner head with reflective targets" width="1400" height="1050" loading="lazy" style="object-position: 20% 50%">
-        <img src="assets/img/welding.jpg" alt="Luke welding steel T-joint test pieces" width="1240" height="1204" loading="lazy">
-      </div>
-      <div class="case-visual visual clip" style="aspect-ratio: 16 / 9; margin-top: 32px"><video src="assets/video/trackit-metrology.mp4" poster="assets/img/trackit-poster.jpg" controls muted playsinline preload="metadata" aria-label="Video of the TrackIt metrology station"></video></div>''',
-"robotweld": '''<div class="thumbs">
-        <img src="assets/img/robot-parts.jpg" alt="Welded frames and fixtures staged on the Chrima shop floor" width="1050" height="1400" loading="lazy">
+"chrima": '''<div class="gallery">
+        <div class="g-video"><video src="assets/video/trackit-metrology.mp4" poster="assets/img/trackit-poster.jpg" controls muted playsinline preload="metadata" aria-label="Video of the TrackIt metrology station"></video></div>
+        <div class="g-side"><img src="assets/img/trackit-pins.jpg" alt="Steel part resting on reflective support pins" width="1400" height="1050" loading="lazy"></div>
+        <div class="g-side"><img src="assets/img/trackit-scanner.jpg" alt="Handheld TrackIt scanner head with reflective targets" width="1400" height="1050" loading="lazy" style="object-position: 20% 50%"></div>
+        <div><img src="assets/img/trackit-laser.jpg" alt="TrackIt scanner projecting laser lines onto a steel part" width="1050" height="1400" loading="lazy"></div>
+        <div><img src="assets/img/trackit-tripod.jpg" alt="Revopoint TrackIt optical tracker on a tripod" width="1050" height="1400" loading="lazy"></div>
+        <div><img src="assets/img/welding.jpg" alt="Luke welding steel T-joint test pieces" width="1240" height="1204" loading="lazy"></div>
       </div>''',
 "f150": '''<div class="thumbs">
         <img src="assets/img/f150-brakes.jpg" alt="Front brake rebuild with new rotor and caliper" width="1050" height="1400" loading="lazy">
@@ -165,10 +163,10 @@ def case(key):
         <div class="case-meta"><span class="label">{e(c["org"])}</span><span class="label">{e(c["role"])}</span><span class="label">{e(c["dates"])}</span></div>
       </header>
       <dl class="spec">
-        <div><dt><span class="label" data-n="01">{c.get("first", "Problem")}</span></dt><dd>{e(c["problem"])}</dd></div>
-        <div><dt><span class="label" data-n="02">Constraints</span></dt><dd>{ul(c["constraints"])}</dd></div>
-        <div><dt><span class="label" data-n="03">Solution</span></dt><dd>{ul(c["solution"])}</dd></div>
-        <div class="result"><dt><span class="label" data-n="04">Result</span></dt><dd>{e(c["result"])}</dd></div>
+        <div><dt><span class="label">{c.get("first", "Problem")}</span></dt><dd>{e(c["problem"])}</dd></div>
+        <div><dt><span class="label">Constraints</span></dt><dd>{ul(c["constraints"])}</dd></div>
+        <div><dt><span class="label">Solution</span></dt><dd>{ul(c["solution"])}</dd></div>
+        <div class="result"><dt><span class="label">Result</span></dt><dd>{e(c["result"])}</dd></div>
       </dl>
       {EXTRA.get(key, "")}
     </div>
@@ -179,7 +177,6 @@ def sub(fn, title, eyebrow, keys, extra=""):
 <main>
 <header class="page-head">
   <div class="wrap">
-    <span class="label">{eyebrow}</span>
     <h1 class="wide">{title}</h1>
   </div>
 </header>
@@ -208,12 +205,13 @@ creds = '''
   <div class="wrap">
     <div class="sec-head"><h2 class="wide">Airmanship</h2></div>
     <div class="pillars rows">
-      <div><span class="label" data-n="01">Planning</span><p>Every flight is planned before engine start: route, weather, NOTAMs, fuel, weight and balance, and aircraft performance for the day's conditions.</p></div>
-      <div><span class="label" data-n="02">Risk assessment</span><p>Hazards are weighed before and during each flight, from weather and terrain to fatigue and aircraft condition, against set personal minimums for a clear go or no-go decision.</p></div>
-      <div><span class="label" data-n="03">Safe practice</span><p>Checklists, standard procedures and clear radio calls on every flight, grounded in safety management systems and human factors training.</p></div>
-      <div><span class="label" data-n="04">Efficient operations</span><p>Safe flying and efficient flying go together: short, direct routes planned around winds aloft and airspace, cruise power and mixture set for conservative fuel use, and no wasted time on the ground or in the air.</p></div>
-      <div><span class="label" data-n="05">Systems knowledge</span><p>The aircraft is understood as one integrated unit: how the engine, fuel, electrical, flight controls and avionics depend on each other, so an abnormal indication can be traced to its cause.</p></div>
-      <div><span class="label" data-n="06">Skill</span><p>220 hours including night flying, building to a Commercial Pilot Licence: precise handling, navigation and decision-making under workload.</p></div>
+      <div><span class="label">Planning</span><p>Every flight is planned before engine start: route, weather, NOTAMs, fuel, weight and balance, and aircraft performance for the day's conditions.</p></div>
+      <div><span class="label">Risk assessment</span><p>Hazards are weighed before and during each flight, from weather and terrain to fatigue and aircraft condition, against set personal minimums for a clear go or no-go decision.</p></div>
+      <div><span class="label">Safe practice</span><p>Checklists, standard procedures and clear radio calls on every flight, grounded in safety management systems and human factors training.</p></div>
+      <div><span class="label">Efficient operations</span><p>Safe flying and efficient flying go together: short, direct routes planned around winds aloft and airspace, cruise power and mixture set for conservative fuel use, and no wasted time on the ground or in the air.</p></div>
+      <div><span class="label">Systems knowledge</span><p>The aircraft is understood as one integrated unit: how the engine, fuel, electrical, flight controls and avionics depend on each other, so an abnormal indication can be traced to its cause.</p></div>
+      <div><span class="label">Skill</span><p>220 hours including night flying, building to a Commercial Pilot Licence: precise handling, navigation and decision-making under workload.</p></div>
+    </div>
   </div>
 </section>
 
@@ -234,8 +232,8 @@ sub("aviation.html", "Aviation", "Flight", [], creds)
 
 panels = "\n".join(f'''      <a class="panel" href="{CASES[k]["page"]}.html#{k}">
         {visual(k)}
-        <div class="panel-cap"><span class="label">{i:02d}</span><div><h3>{e(CASES[k]["title"])}</h3><span class="label">{e(CASES[k]["org"])}</span></div><span class="go" aria-hidden="true">&rarr;</span></div>
-      </a>''' for i, k in enumerate(ORDER, 1))
+        <div class="panel-cap"><div><h3>{e(CASES[k]["title"])}</h3><span class="label">{e(CASES[k]["org"])}</span></div><span class="go" aria-hidden="true">&rarr;</span></div>
+      </a>''' for k in ORDER)
 
 home = f'''
 <header class="hero" id="top">
